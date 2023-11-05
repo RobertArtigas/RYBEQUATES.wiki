@@ -1,4 +1,4 @@
-## Welcome to the RYBEQUATES wiki!
+## The RYBEQUATES wiki!
 
 This is where the examples start for your Clarion EQUATES templates.
 
