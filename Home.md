@@ -3,10 +3,10 @@
 This is where the examples start for your Clarion EQUATES templates.
 
 * [Introduction](Introduction)
-* [Choices and Decisions](Choices-and-Decisions)
-* [Tools](Tools)
-* [To Do List](To-Do-List)
-* [FeedBack](Feedback)
+* 
+* 
+* 
+* 
 
 
 ##
