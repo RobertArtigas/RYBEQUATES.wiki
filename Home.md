@@ -1,6 +1,6 @@
 ## The RYBEQUATES wiki!
 
-This is where the examples start for your Clarion EQUATES templates.
+This is where the examples start for the Clarion EQUATES templates.
 
 * [Introduction](Introduction)
 * 
