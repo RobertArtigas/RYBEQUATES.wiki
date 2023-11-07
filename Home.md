@@ -19,6 +19,15 @@ This is where the examples start for the Clarion EQUATES templates.
 ##
 ###
 
-Can I trust you, my friend?<BR/>
-If you can't, then what is my assurance worth?<BR/>
-_Robert A. Heinlein_
+We do not ask for the lives we are given. <br/>
+But each has the right to defend that life. <br/>
+I have fought to defend mine. <br/>
+And when the forces of darkness return, <br/>
+you shall know that I am out there <br/>
+Fighting to defend yours. <br/>
+I, descender of the demon horde. <br/>
+I, my father's son. <br/>
+_I, Frankenstein._
+
+
+
