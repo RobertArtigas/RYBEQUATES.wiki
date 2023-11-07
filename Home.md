@@ -24,7 +24,7 @@ But each has the right to defend that life. <br/>
 I have fought to defend mine. <br/>
 And when the forces of darkness return, <br/>
 you shall know that I am out there <br/>
-Fighting to defend yours. <br/>
+fighting to defend yours. <br/>
 I, descender of the demon horde. <br/>
 I, my father's son. <br/>
 _I, Frankenstein._
