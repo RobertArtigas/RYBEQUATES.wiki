@@ -22,5 +22,4 @@ I think I know enough of hate <br/>
 To say that for destruction ice <br/>
 Is also great <br/>
 And would suffice. <br/>
- <br/>
 _Fire and Ice - Robert Frost_ <br/>
