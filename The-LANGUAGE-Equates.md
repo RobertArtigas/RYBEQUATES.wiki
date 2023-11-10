@@ -1,3 +1,7 @@
+## LANGUAGE Equates (RYB011.TPW,RYB012.TPW)
+
+Screen Shots
+
 ##
 
 [Code](https://github.com/RobertArtigas/RYBEQUATES) 
