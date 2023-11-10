@@ -1,1 +1,1 @@
-## ENTITY Equates
+## ENTITY Equates (RYB101.TPW,RYB102.TPW)
