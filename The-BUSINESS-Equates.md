@@ -24,7 +24,7 @@ Clad in robes of silk... Destiny...  <br/>
 Destiny... Destiny is invisible and yet visible,  <br/>
 and men may try to hide yet it's waters  <br/>
 mark it clearly like a rainbow in the sky.  <br/>
-Destiny is a place where both good and evil wait, 
+Destiny is a place where both good and evil wait,  <br/>
 and yet their very equality that bates their power,  <br/>
 for it is the deeds of weak and mortal men  <br/>
 that may tip the scales one way or the other,  <br/>
