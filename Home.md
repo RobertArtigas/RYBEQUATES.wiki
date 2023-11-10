@@ -7,6 +7,7 @@ This is where the examples start for the Clarion EQUATES templates.
 * 
 * [RYB101,RYB102](RYB101,RYB102: ENTITY equates)
 * [RYB111,RYB112](RYB111,RYB112: BUSINESS equates)
+*
 
 
 ##
