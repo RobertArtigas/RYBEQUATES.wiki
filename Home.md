@@ -5,8 +5,8 @@ This is where the examples start for the Clarion EQUATES templates.
 * [Introduction](Introduction)
 * [RYB011,RYB012: LANGUAGE Equates](RYB011_RYB012_LANGUAGE_Equates)
 *
-* [RYB101 RYB102](RYB101 RYB102 - ENTITY equates)
-* [RYB111 RYB112](RYB111 RYB112 - BUSINESS equates)
+* [RYB101,RYB102: ENTITY Equates](RYB101_RYB102_ENTITY_Equates)
+* [RYB111,RYB112: BUSINESS Equates](RYB111_RYB112_BUSINESS_Equates)
 *
 
 
