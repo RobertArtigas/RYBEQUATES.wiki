@@ -3,10 +3,10 @@
 This is where the examples start for the Clarion EQUATES templates.
 
 * [Introduction](Introduction)
-* [RYB011,RYB012: LANGUAGE Equates](The-LANGUAGE-Equates)
+* [RYB011,RYB012: LANGUAGE Equates](The_LANGUAGE_Equates)
 *
-* [RYB101,RYB102: ENTITY Equates](The-ENTITY-Equates)
-* [RYB111,RYB112: BUSINESS Equates](The-BUSINESS-Equates)
+* [RYB101,RYB102: ENTITY Equates](The_ENTITY_Equates)
+* [RYB111,RYB112: BUSINESS Equates](The_BUSINESS_Equates)
 *
 
 
