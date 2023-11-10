@@ -3,10 +3,10 @@
 This is where the examples start for the Clarion EQUATES templates.
 
 * [Introduction](Introduction)
-* [RYB011,RYB012: LANGUAGE Equates](RYB011_RYB012_LANGUAGE_Equates)
+* [RYB011,RYB012: LANGUAGE Equates](The_LANGUAGE_Equates)
 *
 * [RYB101,RYB102: ENTITY Equates](The_ENTITY_Equates)
-* [RYB111,RYB112: BUSINESS Equates](RYB111_RYB112_BUSINESS_Equates)
+* [RYB111,RYB112: BUSINESS Equates](The_BUSINESS_Equates)
 *
 
 
@@ -28,7 +28,7 @@ you shall know that I am out there <br/>
 fighting to defend yours. <br/>
 I, descender of the demon horde. <br/>
 I, my father's son. <br/>
-_I, Frankenstein._
+_I, Frankenstein._ <br/>
 
 
 
