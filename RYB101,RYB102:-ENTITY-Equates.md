@@ -1,1 +1,1 @@
-## RYB101,RYB102: ENTITY Equates
+## ENTITY Equates
