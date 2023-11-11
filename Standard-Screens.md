@@ -1,4 +1,4 @@
-## Standard Screens
+There are two standard screens
 
 
 ## Documentation
