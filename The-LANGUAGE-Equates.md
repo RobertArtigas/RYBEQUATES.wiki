@@ -2,7 +2,7 @@
 
 ISO-639-3 Language equates
 
-##
+## Screens
 ###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_01.png)
