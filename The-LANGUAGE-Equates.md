@@ -11,9 +11,11 @@ Screen Shots
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_07.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_08.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_09.png)
+<!--
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_10.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_11.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_12.png)
+-->
 
 ##
 
