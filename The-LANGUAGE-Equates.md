@@ -40,7 +40,7 @@ ISO-639-3 Language equates
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_12.png)
 -->
 
-## Equates
+## Equates ISO-639-1
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_31.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_32.png)
