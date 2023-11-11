@@ -1,6 +1,42 @@
 ## BUSINESS Equates (RYB111.TPW,RYB112.TPW)
 
 Screen Shots
+## Screen
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_01.png)
+
+##
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_02.png)
+
+##
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_03.png)
+
+#
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_04.png)
+
+#
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_05.png)
+
+## Equates
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_12.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_13.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_14.png)
+
+## Data
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_22.png)
+
+## Text
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_32.png)
 
 ##
 
