@@ -21,9 +21,17 @@ ISO-639-3 Language equates
 ###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_04.png)
+
+##
+###
+
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_05.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_06.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_07.png)
+
+##
+###
+
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_08.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_09.png)
 <!--
