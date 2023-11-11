@@ -1,4 +1,4 @@
-There are two standard screens
+There are two standard screens available on all the templates.
 
 
 ## Documentation
