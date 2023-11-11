@@ -56,8 +56,8 @@ No race is lost until in fact it's won,  <br/>
 and close behind you comes the black   <br/>
 and evil son spawned by the devil,  <br/>
 suckled upon black milk of human form...  <br/>
-Clad in robes of silk... Destiny...  <br/>
-Destiny... Destiny is invisible and yet visible,  <br/>
+Clad in robes of silk... Destiny... Destiny... <br/>
+Destiny is invisible and yet visible,  <br/>
 and men may try to hide yet it's waters  <br/>
 mark it clearly like a rainbow in the sky.  <br/>
 Destiny is a place where both good and evil wait,  <br/>
