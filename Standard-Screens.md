@@ -4,7 +4,7 @@ There are two standard screens available on all the templates.
 ## Documentation
 
 
-## Template List
+## Templates List
 
 
 ## Version changes
