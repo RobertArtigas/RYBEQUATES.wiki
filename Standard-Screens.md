@@ -23,3 +23,10 @@ There are two standard screens available on all the templates.
 
 ##
 ###
+
+From the land beyond beyond. <br/>
+From the world past hope and fear. <br/>
+I bid you, genie, now appear. <br/>
+_The 7th Voyage of Simbad_ <br/>
+
+
