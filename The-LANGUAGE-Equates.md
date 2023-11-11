@@ -40,6 +40,23 @@ ISO-639-3 Language equates
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_12.png)
 -->
 
+## Equates
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_32.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_33.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_34.png)
+
+## Data
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_41.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_42.png)
+
+## Text
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_51.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_52.png)
+
 ##
 
 [Code](https://github.com/RobertArtigas/RYBEQUATES) 
