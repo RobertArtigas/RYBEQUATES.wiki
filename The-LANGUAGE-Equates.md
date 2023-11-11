@@ -1,6 +1,6 @@
 ## LANGUAGE Equates (RYB011.TPW,RYB012.TPW)
 
-Screen Shots
+ISO-639-3 Language equates
 
 ##
 ###
@@ -16,6 +16,10 @@ Screen Shots
 ###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_03.png)
+
+##
+###
+
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_04.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_05.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_06.png)
