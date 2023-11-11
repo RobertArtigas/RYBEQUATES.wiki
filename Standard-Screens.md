@@ -10,7 +10,7 @@ There are two standard screens available on all the templates.
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_11.png)
 
 
-## Version changes
+## Version Changes
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_12.png)
 
