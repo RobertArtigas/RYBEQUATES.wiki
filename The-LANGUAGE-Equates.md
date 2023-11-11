@@ -47,6 +47,27 @@ ISO-639-3 Language equates
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_33.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_34.png)
 
+## Equates ISO-639-2B
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_61.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_62.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_63.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_64.png)
+
+## Equates ISO-639-2T
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_71.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_72.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_73.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_74.png)
+
+## Equates ISO-639-3
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_81.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_82.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_83.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_84.png)
+
 ## Data
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_41.png)
