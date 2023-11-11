@@ -67,3 +67,50 @@ ISO-639-3 Language equates
 ##
 ###
 
+[Verse 1] <br/>
+Down the street you can hear her scream "You're a disgrace" <br/>
+As she slams the door in his drunken face <br/>
+And now he stands outside <br/>
+And all the neighbors start to gossip and drool <br/>
+He cries "Oh girl, you must be mad <br/>
+What happened to the sweet love you and me had?" <br/>
+Against the door he leans and starts a scene <br/>
+And his tears fall and burn the garden green <br/>
+ <br/>
+[Chorus] <br/>
+And so castles made of sand <br/>
+Fall in the sea eventually <br/>
+ <br/>
+[Verse 2] <br/>
+A little Indian brave who before he was ten <br/>
+Played war games in the woods with his Indian friends <br/>
+And he built a dream that when he grew up <br/>
+He would be a fearless warrior, Indian Chief <br/>
+Many moons passed, and more the dream grew strong <br/>
+Until tomorrow he would sing his first war song <br/>
+And fight his first battle <br/>
+But something went wrong <br/>
+Surprise attack killed him in his sleep that night <br/>
+ <br/>
+[Chorus] <br/>
+And so castles made of sand <br/>
+Melts into the sea eventually <br/>
+ <br/>
+[Verse 3] <br/>
+There was a young girl whose heart was a frown <br/>
+'Cause she was crippled for life and she couldn't speak a sound <br/>
+And she wished and prayed she could stop living <br/>
+So she decided to die <br/>
+She drew her wheelchair to the edge of the shore <br/>
+And to her legs she smiled, "You won't hurt me no more" <br/>
+But then a sight she'd never seen made her jump and say <br/>
+"Look, a golden winged ship is passing my way" <br/>
+And it really didn't have to stop <br/>
+It just kept on going <br/>
+ <br/>
+[Outro] <br/>
+And so castles made of sand <br/>
+Slips into the sea eventually <br/>
+ <br/>
+_Castles Made of Sand - Jimmy Hendrix_ <br/>
+
