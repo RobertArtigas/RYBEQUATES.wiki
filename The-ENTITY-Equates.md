@@ -2,6 +2,14 @@
 
 Screen Shots
 
+## Screen
+
+## Equates
+
+## Data
+
+## Text
+
 ##
 
 [Code](https://github.com/RobertArtigas/RYBEQUATES) 
