@@ -87,4 +87,4 @@ Oh, Sweet Lover <br/>
 Spill all my blood for you <br/>
 Oh, Sweet Baby <br/>
  <br/>
-_War Heroes: Izabella - Jimmy Hendrix_ <br/>
+_War Heroes: Izabella - Jimi Hendrix_ <br/>
