@@ -6,7 +6,7 @@ Each has industry has a **BOM** (Bill Of Materials) and a **BOO** (Bill Of Opera
 
 Each business has a way of measuring their success compared to other business. In the US (United States of America) the taxing authority, the [IRS](https://www.irs.gov/statistics/soi-tax-stats-business-tax-statistics) has some business tax statistics that it expects your specific business to have that are similar to other businesses in the same category. 
 
-Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that, creation, operations and goals become easier.
+Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that, creation, operations, and goals become easier.
 
 This is the original category that started this EQUATES programming path. 
 
