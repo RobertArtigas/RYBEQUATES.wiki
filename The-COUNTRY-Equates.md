@@ -1,4 +1,4 @@
-You will have to create a source file put together from internet sources or bought from a vendor.
+You will have to create a source file put together from internet sources or buy it from a vendor.
 
 MAYBE... <br/>
 [GeoNames](https://www.geonames.org/) <br/>
