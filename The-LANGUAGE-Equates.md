@@ -8,6 +8,8 @@ The other standards ISO-639-2B, ISO-639-2T, and ISO-639-3 can generate EQUATES a
 
 You can look at the EQUATES section of the generated EQUATES file and see how many languages each standard generates.
 
+The complete set of language standards can be downloaded for the [SIL](https://iso639-3.sil.org/code_tables/download_tables) website.
+
 ## Screens
 ###
 
