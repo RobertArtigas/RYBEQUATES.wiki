@@ -1,6 +1,10 @@
 ## ENTITY Equates (RYB101.TPW,RYB102.TPW)
 
-Screen Shots
+The category of entities attempts to encompass what you would call consciousness or self-awareness or uniqueness of some kind. And while some of these categories come from the realm of science fiction, they can bring up some interesting topics for conversation. I probably could make the categories bigger, just chose a particular point to stop this and do some more reflection on the category. 
+
+The movies, "I, Robot" and "Bicentennial Man" brought up some interesting questions about robots and consciousness for the thoughtful. The "Outer Limits" or the "Twilight Zone" about other forms of life. "Marvel" and "DC" with the questions of enhanced individuals. Some of these items might become questions for our collective society in the near future.
+
+If you are not comfortable with some of the categories, stick to the legal category area.
 
 ## Screen
 
