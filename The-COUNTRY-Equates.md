@@ -8,4 +8,5 @@ MAYBE... <br/>
 [NationsOnline](https://www.nationsonline.org/oneworld/countries_of_the_world.htm) <br/>
 [Statoids](http://www.statoids.com/wab.html)<br/>
 [United Nations](https://www.un.org/en/about-us/member-states) <br>
+[NATO](https://en.wikipedia.org/wiki/List_of_NATO_country_codes)
 <br>
