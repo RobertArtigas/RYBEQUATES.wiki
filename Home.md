@@ -13,7 +13,8 @@ This is where the examples start for the Clarion EQUATES templates.
 * [RYB023,RYB024: ADMIN1 Equates](The-ADMIN1-Equates)
 * [RYB025,RYB026: ADMIN2 Equates](The-ADMIN2-Equates)
 * 
-<!-- * [RYB027,RYB028: ADMIN3 Equates](The-ADMIN3-Equates)
+<!-- 
+* [RYB027,RYB028: ADMIN3 Equates](The-ADMIN3-Equates)
 * [RYB029,RYB030: ADMIN4 Equates](The-ADMIN4-Equates)
 * [RYB031,RYB032: ADMIN5 Equates](The-ADMIN5-Equates)
 * [RYB033,RYB034: ADMIN6 Equates](The-ADMIN6-Equates)
