@@ -1,6 +1,8 @@
 ## LANGUAGE Equates (RYB011.TPW,RYB012.TPW)
 
-Since communication is important, the first large equates category handled was the language equates. The international standards for this are ISO-639-1, ISO-639-2B, ISO-639-2T, and ISO-639-3. The one that is mostly used in business computer systems is the ISO-639-1, and that is the standard that is reflected as the current default implementation.
+Since communication is important, the first large equates category handled was the language equates. The international standards for this are ISO-639-1, ISO-639-2B, ISO-639-2T, and ISO-639-3. 
+
+The one that is mostly used in business computer systems is the ISO-639-1, and that is the standard that is reflected as the current default implementation.
 
 The other standards ISO-639-2B, ISO-639-2T, and ISO-639-3 can be generated also, but those are normally used for linguistic systems that only deal with the processing of language. 
 
