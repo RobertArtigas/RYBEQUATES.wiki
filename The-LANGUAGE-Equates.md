@@ -1,10 +1,10 @@
 ## LANGUAGE Equates (RYB011.TPW,RYB012.TPW)
 
-Since communication is important, the first large EQUATES category handled was the language EQUATES. The international standards for this are ISO-639-1, ISO-639-2B, ISO-639-2T, and ISO-639-3. 
+Since communication is important, the first large EQUATES category handled was the language EQUATES. The international standards for this are **ISO-639-1, ISO-639-2B, ISO-639-2T, and ISO-639-3.** 
 
-The one that is mostly used in business computer systems is the ISO-639-1, and that is the standard that is reflected as the current default EQUATES implementation. These are the basic languages. And of those, only a few languages are factually implemented in most computer systems. And while automatic translation between languages can be achieved with [Google Translate](https://translate.google.com/), we still have a bit to travel for written software.
+The one that is mostly used in business computer systems is the **ISO-639-1**, and that is the standard that is reflected as the current default EQUATES implementation. These are the basic languages. And of those, only a few languages are factually implemented in most computer systems. And while automatic translation between languages can be achieved with [Google Translate](https://translate.google.com/), we still have a bit to travel for written software.
 
-The other standards ISO-639-2B, ISO-639-2T, and ISO-639-3 can generate EQUATES also with this template, but those are normally used for linguistic systems that only deal with the processing of language. 
+The other standards **ISO-639-2B, ISO-639-2T, and ISO-639-3** can generate EQUATES also with this template, but those are normally used for linguistic systems that only deal with the processing of language. 
 
 You can look at the EQUATES section of the generated EQUATES file and see how many languages each standard generates.
 
