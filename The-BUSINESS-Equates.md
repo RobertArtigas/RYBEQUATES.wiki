@@ -2,7 +2,7 @@
 
 The BUSINESS category came from my brain during a weekend while I was thinking about the concept of businesses and the act of creation. Businesses seem to be all manufacturing, a product or service at the heart of whatever they are doing. While each unique industry has specific items to consider, pretty much the general process they all engage in is manufacturing. 
 
-Each has industry has a BOM (Bill Of Materials) and a BOO (Bill Of Operations).
+Each has industry has a **BOM** (Bill Of Materials) and a **BOO** (Bill Of Operations).
 
 Each business has a way of measuring their success. In the US (United States of America) the taxing authority, the [IRS](https://www.irs.gov/statistics/soi-tax-stats-business-tax-statistics) has some business tax statistics that it expects your specific business to have that are similar to other businesses in the same category. 
 
