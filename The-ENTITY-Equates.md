@@ -4,6 +4,8 @@ The category of entities attempts to encompass what you would call consciousness
 
 The movies, "I, Robot" and "Bicentennial Man" brought up some interesting questions about robots and consciousness for the thoughtful. The "Outer Limits" or the "Twilight Zone" about other forms of life. "Marvel" and "DC" with the questions of enhanced individuals. Some of these items might become questions for our collective society in the near future.
 
+It was deliberate that I made "Politicians" their own category.
+
 If you are not comfortable with some of the categories, stick to the legal category area.
 
 ## Screen
