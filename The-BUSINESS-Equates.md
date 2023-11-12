@@ -1,6 +1,6 @@
 ## BUSINESS Equates (RYB111.TPW,RYB112.TPW)
 
-The BUSINESS category came from my brain during a weekend while I was thinking about the concept of businesses and the act of creation. All businesses are manufacturing a product or service at the heart of whatever they are doing. While each unique industry has specific items to consider, pretty much the general process it engages in is manufacturing. 
+The BUSINESS category came from my brain during a weekend while I was thinking about the concept of businesses and the act of creation. Businesses seem to be all manufacturing, a product or service at the heart of whatever they are doing. While each unique industry has specific items to consider, pretty much the general process they all engage in is manufacturing. 
 
 Each has industry has a BOM (Bill Of Materials) and a BOO (Bill Of Operations).
 
