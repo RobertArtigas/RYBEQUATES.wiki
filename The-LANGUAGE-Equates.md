@@ -135,5 +135,5 @@ It just kept on going <br/>
 And so castles made of sand <br/>
 Slips into the sea eventually <br/>
  <br/>
-_Castles Made of Sand - Jimmy Hendrix_ <br/>
+_Castles Made of Sand - Jimi Hendrix_ <br/>
 
