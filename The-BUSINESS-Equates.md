@@ -4,7 +4,7 @@ The BUSINESS category came from my brain during a weekend while I was thinking a
 
 Each has industry has a **BOM** (Bill Of Materials) and a **BOO** (Bill Of Operations). So it really does not matter what is the business category. Once the concept is understood and practiced, you should be able to run any business, including your day-to-day life. The term **serial entrepreneur** is what we call these individuals.
 
-Each business has a way of measuring their success compared to other business. In the US (United States of America) the taxing authority, the [IRS](https://www.irs.gov/statistics/soi-tax-stats-business-tax-statistics) has some business tax statistics that it expects your specific business to have that are similar to other businesses in the same category. 
+Each business has a way of measuring their success internally and externally as compared to other business. In the US (United States of America) the taxing authority, the [IRS](https://www.irs.gov/statistics/soi-tax-stats-business-tax-statistics) has some business tax statistics that it expects your specific business to have that are similar to other businesses in the same category. 
 
 Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that, creation, operations, and goals become easier.
 
