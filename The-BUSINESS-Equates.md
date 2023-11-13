@@ -8,7 +8,7 @@ Each business has a way of measuring their success internally and externally as 
 
 Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that concept, creation, operations, and goals become easier.
 
-This is the original category that started this EQUATES programming path. There was a need to express this concept in a way that could be automated by programming.
+This is the original category that started this EQUATES programming path. There was a need to express this concept in a way that could be automated with programming.
 
 ## Screen
 
