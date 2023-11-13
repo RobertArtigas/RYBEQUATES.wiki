@@ -1,6 +1,6 @@
 You will have to create a source file put together from internet sources or buy it from a vendor.
 
-[GEONAMES Country Data](https://download.geonames.org/export/dump/countryInfo.txt)
+You can download the source data from [GeoNames Country Data](https://download.geonames.org/export/dump/countryInfo.txt) from the [GeoNames](https://www.geonames.org/) website.
 
 ## Screens
 
