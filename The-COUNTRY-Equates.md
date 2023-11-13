@@ -11,3 +11,25 @@ MAYBE... <br/>
 [NATO](https://en.wikipedia.org/wiki/List_of_NATO_country_codes) <br/>
 [USGS](https://www.usgs.gov/the-national-map-data-delivery/gis-data-download) <br/>
 <br>
+
+## Screens
+
+## Equates
+
+## Text
+
+##
+
+[Code](https://github.com/RobertArtigas/RYBEQUATES) 
+[Wiki](https://github.com/RobertArtigas/RYBEQUATES/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+
+"...the distinction between past, present and <br/>
+future is only a stubbornly persistent illusion." <br/>
+_- Albert Einstein_ <br/>
+
+##
