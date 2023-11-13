@@ -2,6 +2,7 @@
 
 This is where the examples start for the Clarion EQUATES templates.
 
+* [Data Sources](Data-Sources)
 * [Introduction](Introduction)
 * [Standard Screens](Standard-Screens)
 * [RYB011,RYB012: LANGUAGE Equates](The-LANGUAGE-Equates)
