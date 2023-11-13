@@ -28,8 +28,9 @@ MAYBE... <br/>
 ##
 ###
 
-"...the distinction between past, present and <br/>
-future is only a stubbornly persistent illusion." <br/>
-_- Albert Einstein_ <br/>
+"I'm not crazy about reality, but it's still <br/>
+the only place to get a decent meal." <br/>
+_-Groucho_ <br/>
+
 
 ##
