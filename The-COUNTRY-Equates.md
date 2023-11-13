@@ -1,5 +1,7 @@
 You will have to create a source file put together from internet sources or buy it from a vendor.
 
+[GEONAMES Country Data](https://download.geonames.org/export/dump/countryInfo.txt)
+
 ## Screens
 
 ## Equates
