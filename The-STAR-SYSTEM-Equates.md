@@ -1,35 +1,35 @@
 
 ## Screens
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_01.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_03.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_04.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_05.png)
 
 ## Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_11.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_21.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_31.png)
 
 ##
 
