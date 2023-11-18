@@ -1,3 +1,8 @@
+A star system or sun is an arbitrary place to start a GIS system. It could start at the universe level, galactic level, then the start system.
+
+Did not seem at this time to start that type of localization that high up, but the star system seemed correct level, since we are now talking about colonization of the moon, Mars, and mining assorted asteroids.   
+
+And while it involves localization, it is a political classification that attempts to define ownership and control of resources. 
 
 ## Screens
 
