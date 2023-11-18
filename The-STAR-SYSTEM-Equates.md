@@ -1,6 +1,9 @@
 
 ## Screens
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_01.png)
+
+
 ## Equates
 
 ## Text
