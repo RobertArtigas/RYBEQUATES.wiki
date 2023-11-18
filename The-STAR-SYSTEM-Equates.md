@@ -21,7 +21,15 @@
 
 ## Equates
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_11.png)
+
+## Data
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_21.png)
+
 ## Text
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_31.png)
 
 ##
 
