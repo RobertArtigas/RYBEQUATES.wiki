@@ -7,7 +7,7 @@ This is where the examples start for the Clarion EQUATES templates.
 * [Standard Screens](Standard-Screens)
 * [RYB011,RYB012: LANGUAGE Equates](The-LANGUAGE-Equates)
 * [RYB013,RYB014: STAR SYSTEM Equates](The-STAR-SYSTEM-Equates)
-* [RYB015,RYB016: PLANETARY BODY Equates](The-PLANETARY-BODIES-Equates)
+* [RYB015,RYB016: PLANETARY BODY Equates](The-PLANETARY-BODY-Equates)
 * [RYB017,RYB018: CONTINENT Equates](The-CONTINENT-Equates)
 * [RYB019,RYB020: CONTINENT AREA Equates](The-CONTINENT-AREA-Equates)
 * [RYB021,RYB022: COUNTRY Equates](The-COUNTRY-Equates)
