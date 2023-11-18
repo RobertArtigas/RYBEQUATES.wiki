@@ -137,7 +137,7 @@ He's coming <br/>
 He's coming <br/>
 Coming <br/>
  <br/>
-[Guitar solo]v
+[Guitar solo] <br/>
  <br/>
 [Outro] <br/>
 Take me away <br/>
