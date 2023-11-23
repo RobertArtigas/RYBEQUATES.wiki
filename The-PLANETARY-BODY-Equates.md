@@ -1,6 +1,14 @@
 
 ## Screens
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/PlanetaryBody_01.png)
+
+##
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/PlanetaryBody_02.png)
+
+
+
 ## Equates
 
 ## Data
