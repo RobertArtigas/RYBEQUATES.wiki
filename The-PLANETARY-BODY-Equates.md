@@ -56,7 +56,7 @@ Isn't that the way? <br/>
 Everybody's got their dues in life to pay, yeah <br/>
  <br/>
 [Interlude] <br/>
-I know nobody knowsv
+I know nobody knows <br/>
 Where it comes and where it goes <br/>
 I know it's everybody's sin <br/>
 You got to lose to know how to win <br/>
