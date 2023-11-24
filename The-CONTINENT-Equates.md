@@ -21,9 +21,17 @@
 
 ## Equates
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_12.png)
+
 ## Data
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_21.png)
+
 ## Text
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_32.png)
 
 ##
 
