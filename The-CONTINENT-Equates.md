@@ -43,6 +43,35 @@ The continent definitions can be found on [Wikepedia](https://en.wikipedia.org/w
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
-###
+
+After all jacks are in their boxes <br/>
+And the clowns have all gone to bed <br/>
+You can hear happiness staggering on down the street <br/>
+Footprints dressed in red <br/>
+ <br/>
+And the wind whispers Mary <br/>
+ <br/>
+A broom is drearily sweeping <br/>
+Up the broken pieces of yesterday's life <br/>
+Somewhere a queen is weeping <br/>
+Somewhere a king has no wife <br/>
+
+And the wind, it cries Mary
+ <br/>
+The traffic lights they turn a blue tomorrow <br/>
+And shine their emptiness down on my bed <br/>
+The tiny island sags downstream <br/>
+'Cause the life that lived is, is dead <br/>
+ <br/>
+And the wind screams Mary <br/>
+ <br/>
+Will the wind ever remember? <br/>
+The names it has blown in the past <br/>
+And with its crutch, its old age and its wisdom <br/>
+It whispers "No, this will be the last" <br/>
+ <br/>
+And the wind cries Mary <br/>
+ <br/>
+_The Wind Cries Mary - Jimi Hendrix_ <br/>
 
 ##
