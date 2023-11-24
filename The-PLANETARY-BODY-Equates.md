@@ -46,8 +46,7 @@ Following this level, would be the Earth's continents. And while we do not have 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
-###
- <br/>
+
 [Verse 1] <br/>
 Every time​ that I look in the mirror <br/>
 All these lines on my face getting clearer <br/>
