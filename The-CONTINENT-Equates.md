@@ -1,4 +1,4 @@
-The continent definitions can be found on [Wikepedia](https://en.wikipedia.org/wiki/Continent). The choice was with the seven continents and the two character alpha codes mimics [GeoNames](https://download.geonames.org/export/dump/) coding with one exception, the **IN=International** code was added.
+The continent definitions can be found on [Wikepedia](https://en.wikipedia.org/wiki/Continent). They have from four to seven continents. The choice for this implementation was with the seven continents and the two character alpha codes mimics [GeoNames](https://download.geonames.org/export/dump/) coding with one exception, the **IN=International** code was added.
 
 
 ## Screens
