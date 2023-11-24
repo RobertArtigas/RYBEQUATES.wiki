@@ -1,3 +1,5 @@
+The continent definitions can be found on [Wikepedia](https://en.wikipedia.org/wiki/Continent). The choice was with the seven continents and the codding mimics [GeoNames]()
+
 
 ## Screens
 
