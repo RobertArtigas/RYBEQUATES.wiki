@@ -1,3 +1,6 @@
+The continent area is a problem that was resolved a while back as how to connect continents to countries. The continent areas concept bridge was used to get the connection done efficiently. It also solves problems on how different institutions group the countries to defined areas on the continents. 
+
+There seems to be no agreement of doing the grouping in any particular way. So the linking definition for continents area was created, and I chose a particular way of doing this linking. As an exercise, the linking concept worked for the U.N. definitions correctly. All items were resolved both ways. So at the time, the concept served as a Rosetta Stone.
 
 ## Screens
 
