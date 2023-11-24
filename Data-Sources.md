@@ -2,6 +2,7 @@ You will have to create a source file put together from internet sources or buy 
 
 MAYBE... <br/>
 [GeoNames](https://www.geonames.org/) <br/>
+[Geonames Feature Codes](https://www.geonames.org/export/codes.html)
 [FreeGisData](https://freegisdata.rtwilson.com/) <br/>
 [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) <br/>
 [WorldOMeter](https://www.worldometers.info/geography/alphabetical-list-of-countries/) <br/>
