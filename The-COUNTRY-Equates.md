@@ -6,7 +6,7 @@ The one thing that might take a little work when you process a new file is the *
 
 There are only three items in the !Region/!EndRegion made available int the **COUNTRY_EQUATES.EQU** file at this time. They are **the EQUATE, the VALUE, and the NAME**. However, there is a lot more data available than is exposed at this time. Exposing that data is a user decision, and the simple loop to expose any individual field of data can be added easily.
 
-The **value** string consists of a HASC value formatted **CONTINENT** code, **CONTINENT AREA** code, and ISO-3166-1 two character alphabetic **COUNTRY** code. You might want to save yourself some work, and just use the **CONTINENT** and ISO-3166-1 two character alphabetic **COUNTRY** code.
+The **value** string consists of a **HASC** value formatted **CONTINENT** code, **CONTINENT AREA** code, and ISO-3166-1 two character alphabetic **COUNTRY** code. You might want to save yourself some work, and just use the **CONTINENT** and ISO-3166-1 two character alphabetic **COUNTRY** code.
 
 ## Screens
 
