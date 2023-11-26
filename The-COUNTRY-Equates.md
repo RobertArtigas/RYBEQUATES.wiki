@@ -1,9 +1,12 @@
 
-You can download the source data from [GeoNames Country Data](https://download.geonames.org/export/dump/countryInfo.txt) from the [GeoNames](https://www.geonames.org/) website. That is the current data reflected on the template at this time.
+You can download the source data from [GeoNames Country Data](https://download.geonames.org/export/dump/countryInfo.txt) from the [GeoNames](https://www.geonames.org/) website. That is the current data reflected on the template at this time. 
+There is some explanation of the data items enclosed, and the individual country data lines were processed by the template.
 
-There are only three items in the !Region/!EndRegion made available at this time. They are the equate, value, and name. However, there is a lot more area available than is exposed at this time. That is a user decision, and the simple loops to expose any individual field can be added easily.
+The one thing that might take a little work when you process a new file is the continent area you need to use between the continent and the country. Save one of the previous templates to add these continent area codes in the right place. If you do not want to do this, just connect the continent code field, period, country code field, and you should be okay to go. Both fields are available with the data.
 
-The value string consists of a HASC value formatted continent, continent area, and ISO-3166-1 two character alphabetic country code. 
+There are only three items in the !Region/!EndRegion made available int the **COUNTRY_EQUATES.EQU** file at this time. They are **the equate, the value, and the name**. However, there is a lot more data available than is exposed at this time. Exposing that data is a user decision, and the simple loop to expose any individual field of data can be added easily.
+
+The **value** string consists of a HASC value formatted continent, continent area, and ISO-3166-1 two character alphabetic country code. You might want to save yourself some work, and just use the continent and ISO-3166-1 two character alphabetic country code.
 
 ## Screens
 
