@@ -4,6 +4,29 @@ You can download the source data from [GeoNames Country Data](https://download.g
 
 ## Screens
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_01.png)
+
+##
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_02.png)
+
+##
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_03.png)
+
+##
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_04.png)
+
+##
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_05.png)
+
+##
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_06.png)
+
+##
+
 ## Equates
 
 ## Data
