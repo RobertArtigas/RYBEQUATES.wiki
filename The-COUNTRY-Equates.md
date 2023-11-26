@@ -1,5 +1,9 @@
 
-You can download the source data from [GeoNames Country Data](https://download.geonames.org/export/dump/countryInfo.txt) from the [GeoNames](https://www.geonames.org/) website.
+You can download the source data from [GeoNames Country Data](https://download.geonames.org/export/dump/countryInfo.txt) from the [GeoNames](https://www.geonames.org/) website. That is the current data reflected on the template at this time.
+
+There are only three items in the !Region/!EndRegion made available at this time. They are the equate, value, and name. However, there is a lot more area available than is exposed at this time. That is a user decision, and the simple loops to expose any individual field can be added easily.
+
+The value string consists of a HASC value formatted continent, continent area, and ISO-3166-1 two character alphabetic country code. 
 
 ## Screens
 
