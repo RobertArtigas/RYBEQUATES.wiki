@@ -3,16 +3,15 @@ There are two standard screens available on all the templates.
 
 ## Documentation
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_10.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Commom_01.png)
 
 ## Templates List
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Commom_02.png)
 
+##
 
-## Version Changes
-
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_12.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Commom_03.png)
 
 ##
 
