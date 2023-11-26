@@ -4,7 +4,7 @@ There is some explanation of the data items enclosed, and the individual country
 
 The one thing that might take a little work when you process a new file is the continent area you need to use between the continent and the country. Save one of the previous templates to add these continent area codes in the right place. If you do not want to do this, just connect the continent code field, period, country code field, and you should be okay to go. Both fields are available with the data.
 
-There are only three items in the !Region/!EndRegion made available int the **COUNTRY_EQUATES.EQU** file at this time. They are **the equate, the value, and the name**. However, there is a lot more data available than is exposed at this time. Exposing that data is a user decision, and the simple loop to expose any individual field of data can be added easily.
+There are only three items in the !Region/!EndRegion made available int the **COUNTRY_EQUATES.EQU** file at this time. They are **the EQUATE, the VALUE, and the NAME**. However, there is a lot more data available than is exposed at this time. Exposing that data is a user decision, and the simple loop to expose any individual field of data can be added easily.
 
 The **value** string consists of a HASC value formatted CONTINENT code, CONTINENT AREA code, and ISO-3166-1 two character alphabetic COUNTRY code. You might want to save yourself some work, and just use the CONTINENT and ISO-3166-1 two character alphabetic COUNTRY code.
 
