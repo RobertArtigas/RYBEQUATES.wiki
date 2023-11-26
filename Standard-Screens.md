@@ -3,15 +3,15 @@ There are two standard screens available on all the templates.
 
 ## Documentation
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Commom_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Common_01.png)
 
 ## Templates List
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Commom_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Common_02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Commom_03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Common_03.png)
 
 ##
 
