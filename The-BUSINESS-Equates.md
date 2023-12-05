@@ -83,4 +83,5 @@ and death to all intruders is their whim.  <br/>
 In that sacred place HID from the eyes of man  <br/>
 is the third gold tablet that completes the plan...  <br/>
 GO now... GO now... Go north... Go north... <br/>
-_The Oracle of all knowledge - The Golden Voyage of Simbad_ <br/>
+ <br/>
+_The Oracle of all Knowledge - The Golden Voyage of Simbad_ <br/>
