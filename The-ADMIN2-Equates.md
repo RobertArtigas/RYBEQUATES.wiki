@@ -1,4 +1,20 @@
 
 The data can be downloaded from the [GeoNames](https://download.geonames.org/export/dump/admin2Codes.txt) website.
 
+## Screens
+
+## Equates
+
+## Data
+
+## Text
+
+## 
+
+[Code](https://github.com/RobertArtigas/RYBEQUATES) 
+[Wiki](https://github.com/RobertArtigas/RYBEQUATES/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
 ##
