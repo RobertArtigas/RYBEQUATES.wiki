@@ -1,6 +1,8 @@
 
 The data can be downloaded from the [GeoNames](https://download.geonames.org/export/dump/admin2Codes.txt) website.
 
+The data here has an added header for convenience.
+
 ## Screens
 
 ## Equates
