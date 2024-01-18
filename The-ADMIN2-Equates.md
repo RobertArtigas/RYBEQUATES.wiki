@@ -19,4 +19,11 @@ The data here has an added header for convenience.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Relationships are the "Kobayashi Maru" test in life.
+You can't win.
+You can't keep from losing.
+Nobody expects you to win.
+It's just a measure of your character.
+
 ##
