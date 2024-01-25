@@ -22,9 +22,9 @@ The data here has an added header for convenience.
 
 Relationships are the "Kobayashi Maru" test in life. <br/>
 You can't win. You can't keep from losing. <br/>
-Nobody really expects you to win. <br/>
+Nobody expects you to win any part of the test. <br/>
 It's just a measure of your character. <br/>
-Though you can do very well in relationships, <br/>
-once you know of this fact in life. <br/>
+Though you can really do very well in life, <br/>
+once you know of this fact about relationships. <br/>
 
 ##
