@@ -24,6 +24,6 @@ Relationships are the "Kobayashi Maru" test in life. <br/>
 You can't win. You can't keep from losing. <br/>
 Nobody really expects you to win. <br/>
 It's just a measure of your character. <br/>
-Thought you can do very well in them, knowing this. <br/>
+Though you can do very well in them, knowing this. <br/>
 
 ##
