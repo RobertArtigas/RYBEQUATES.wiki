@@ -17,12 +17,19 @@ The data here has an added header for convenience.
 ## Equates
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B09.png)
+
 ## Data
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B19.png)
+
 ## Text
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B29.png)
 
 ## 
 
