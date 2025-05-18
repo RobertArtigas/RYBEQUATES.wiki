@@ -79,15 +79,26 @@ This is the original category that started this EQUATES programming path. There 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C39.png)
 
 
-## Data
+## CSV Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_21.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_22.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D03.png)
 
-## Text
+## Text Data
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_31.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_32.png)
+
+## XML Data
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D19.png)
+
+## JSON Data
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D29.png)
 
 ##
 
