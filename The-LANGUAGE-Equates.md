@@ -11,34 +11,28 @@ You can look at the EQUATES section of the generated EQUATES file and see how ma
 The complete set of language standards can be downloaded for the [SIL](https://iso639-3.sil.org/code_tables/download_tables) website.
 
 ## Screens
-###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_01.png)
 
 ##
-###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_02.png)
 
 ##
-###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_03.png)
 
 ##
-###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_04.png)
 
 ##
-###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_05.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_06.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_07.png)
 
 ##
-###
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_08.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_09.png)
