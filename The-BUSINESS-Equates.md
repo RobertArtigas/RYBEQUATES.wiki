@@ -57,6 +57,28 @@ This is the original category that started this EQUATES programming path. There 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B07.png)
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B08.png)
 
+## CSharp Equates
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C09.png)
+
+## Python Equates
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C19.png)
+
+## TypeScript Equates
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C29.png)
+
+
+## JavaScript Equates
+
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C39.png)
+
+
 ## Data
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_21.png)
