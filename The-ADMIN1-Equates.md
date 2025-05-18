@@ -4,6 +4,12 @@ The data here has an added header for convenience.
 
 ## Screens
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A05.png)
+
 ## Equates
 
 ## Data
