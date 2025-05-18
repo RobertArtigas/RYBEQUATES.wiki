@@ -4,11 +4,8 @@ The data can be downloaded from the [GeoNames](https://download.geonames.org/exp
 The data here has an added header for convenience.
 
 ## Screens
-
 ## Equates
-
 ## Data
-
 ## Text
 
 ## 
