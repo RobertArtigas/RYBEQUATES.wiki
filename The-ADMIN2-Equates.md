@@ -3,6 +3,8 @@ The data can be downloaded from the [GeoNames](https://download.geonames.org/exp
 
 The data here has an added header for convenience.
 
+**NOTE: This cannot be built with templates. The amount of data is a bit much for internal template QUEUES to handle so you will have to read the data into the backend database directly and proceed from there.**
+
 ## Screens
 ## Equates
 ## Data
