@@ -16,6 +16,10 @@ The data here has an added header for convenience.
 
 ## Equates
 
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
 ## Data
 
 ## Text
