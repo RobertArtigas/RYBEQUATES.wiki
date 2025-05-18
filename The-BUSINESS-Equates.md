@@ -48,10 +48,14 @@ This is the original category that started this EQUATES programming path. There 
 
 ## Clarion Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_12.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_13.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_14.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B06.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B07.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B08.png)
 
 ## Data
 
