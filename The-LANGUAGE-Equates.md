@@ -29,14 +29,21 @@ The complete set of language standards can be downloaded for the [SIL](https://i
 ##
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_05.png)
+
 ##
+
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_06.png)
+
 ##
+
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_07.png)
 
 ##
 
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_08.png)
+
+##
+
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_09.png)
 <!--
 ![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_10.png)
