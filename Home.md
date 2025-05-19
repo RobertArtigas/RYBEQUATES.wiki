@@ -12,7 +12,7 @@ This is where the examples start for the Clarion EQUATES templates.
 * [RYB019,RYB020: CONTINENT AREA Equates](The-CONTINENT-AREA-Equates)
 * [RYB021,RYB022: COUNTRY Equates](The-COUNTRY-Equates)
 * [RYB023,RYB024: ADMIN1 Equates](The-ADMIN1-Equates)
-* [RYB025,RYB026: ADMIN2 Equates](The-ADMIN2-Equates) /t[NOT AVAILABLE]
+* [RYB025,RYB026: ADMIN2 Equates](The-ADMIN2-Equates) [NOT AVAILABLE]
 <!-- DO NOT USE
 * [RYB027,RYB028: ADMIN3 Equates](The-ADMIN3-Equates)
 * [RYB029,RYB030: ADMIN4 Equates](The-ADMIN4-Equates)
