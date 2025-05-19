@@ -12,8 +12,8 @@ This is where the examples start for the Clarion EQUATES templates.
 * [RYB019,RYB020: CONTINENT AREA Equates](The-CONTINENT-AREA-Equates)
 * [RYB021,RYB022: COUNTRY Equates](The-COUNTRY-Equates)
 * [RYB023,RYB024: ADMIN1 Equates](The-ADMIN1-Equates)
-* [RYB025,RYB026: ADMIN2 Equates](The-ADMIN2-Equates)
-<!-- 
+* [RYB025,RYB026: ADMIN2 Equates](The-ADMIN2-Equates) [NOT AVAILABLE]
+<!-- DO NOT USE
 * [RYB027,RYB028: ADMIN3 Equates](The-ADMIN3-Equates)
 * [RYB029,RYB030: ADMIN4 Equates](The-ADMIN4-Equates)
 * [RYB031,RYB032: ADMIN5 Equates](The-ADMIN5-Equates)
@@ -21,7 +21,7 @@ This is where the examples start for the Clarion EQUATES templates.
 * [RYB035,RYB036: ADMIN7 Equates](The-ADMIN7-Equates)
 * [RYB037,RYB038: ADMIN8 Equates](The-ADMIN8-Equates)
 * [RYB039,RYB040: ADMIN9 Equates](The-ADMIN9-Equates) -->
-* [RYB041,RYB042: CITY Equates](The-CITY-Equates)
+* [RYB041,RYB042: CITY Equates](The-CITY-Equates) [NOT AVAILABLE]
 *
 * [RYB101,RYB102: ENTITY Equates](The-ENTITY-Equates)
 * [RYB111,RYB112: BUSINESS Equates](The-BUSINESS-Equates)
