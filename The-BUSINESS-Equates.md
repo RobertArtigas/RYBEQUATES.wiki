@@ -1,6 +1,6 @@
 ## BUSINESS Equates (RYB111.TPW,RYB112.TPW)
 
-The BUSINESS category came from my brain during a weekend while I was thinking about the concept of businesses and the act of creation. About the concept of game theory and **how** it was related to businesses. And about a unifying concept about **why** any business was happening at any time. Businesses seem to be any time **manufacturing a product or service**, at the heart of **what** they are doing. While each unique industry has specific items to consider, pretty much the general process they all engage in is, **manufacturing.** 
+The **BUSINESS** category came from my brain during a weekend while I was thinking about the concept of businesses and the act of creation. About the concept of game theory and **how** it was related to businesses. And about a unifying concept about **why** any business was happening at any time. Businesses seem to be any time **manufacturing a product or service**, at the heart of **what** they are doing. While each unique industry has specific items to consider, pretty much the general process they all engage in is, **manufacturing.** 
 
 Each has industry has a **BOM** (**B**ill **O**f **M**aterials) and a **BOO** (**B**ill **O**f **O**perations). So it really does not matter what is the business category. Once the concept is understood and practiced, you should be able to run any business, including your day-to-day life. The term **serial entrepreneur** is what we call these individuals.
 
