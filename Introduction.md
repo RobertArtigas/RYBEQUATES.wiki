@@ -8,7 +8,7 @@ At the same time, you create a comma-delimited file (CSV), a data source that co
 
 These equate generators, have numerous techniques that allow code generations as #UTILITY or #EXTENSION templates. In most cases, you have both types for a specific subject of generation. These were created for some of the projects that have been worked on. Some of these are even used in production systems with some of the individuals that found them useful.
 
-There are a few examples that use imported data downloaded from the internet. It reads a source file with the template language and creates the equates for program language source file you have made a choice to program. 
+There are a few examples that use imported data downloaded from the internet. It reads a source file with the template language and creates the equates for program language source file you have made a choice to program. You need a source-of-truth document. I can be the template, an import file, a CSV, or an SQL file to begin with. You can read that file, process with a utility of some kind, and produce your source equates include file in your preferred computer language.
 
 You have to deal with some delimited data source file, read it, output the specific computer source language of choice, create your CSV or other additional data source file, and you sh
 
