@@ -12,7 +12,7 @@ There are a few examples that use imported data downloaded from the internet. It
 
 You have to deal with some delimited data source file, read it, output the specific computer source language of choice, create your CSV or other additional data source file, and you sh
 
-
+The [BUSINESS](https://github.com/RobertArtigas/RYBEQUATES/wiki/The-BUSINESS-Equates) equates example produces equates in the computer languages for Clarion, CSharp, Python, TypeScript, and JavaScript. It produces Data Sources in CSV, XML, and JSON. 
 
 ##
 
