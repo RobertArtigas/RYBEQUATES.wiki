@@ -10,7 +10,7 @@ In the US (United States of America) the taxing authority, the [IRS](https://www
 
 Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that concept, creation, operations, and goals become easier.
 
-This is the original category that started this EQUATES programming path. There was a need to express this concept in a way that could be automated with programming.
+This is the original category that started this EQUATES programming path. There was a need to express this concept in a way that could be automated with programming. And it all starts with the **Why**, **How**, and **What** of manufacturing.
 
 ## Screen
 
