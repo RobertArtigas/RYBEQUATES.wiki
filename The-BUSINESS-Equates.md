@@ -2,7 +2,7 @@
 
 The **BUSINESS** category came from my brain during a weekend while I was thinking about the concept of businesses and the act of creation. About the concept of game theory and **how** it was related to businesses. And about a unifying concept about **why** any business was happening at any time. Businesses seem to at be any time **manufacturing a product or service**, at the heart of **what** they are doing. While each unique industry has specific items to consider, pretty much the general process they all engage in is, **manufacturing.** 
 
-Each has industry has a **BOM** (**B**ill **O**f **M**aterials) and a **BOO** (**B**ill **O**f **O**perations). So it really does not matter what is the business category. Once the concept is understood and practiced, you should be able to run any business, including your day-to-day life. The term **serial entrepreneur** is what we call these individuals.
+Each business in an industry has a **BOM** (**B**ill **O**f **M**aterials) and a **BOO** (**B**ill **O**f **O**perations). So it really does not matter what is the business category. Once the concept is understood and practiced, you should be able to run any business, including your day-to-day life. The term **serial entrepreneur** is what we call these individuals.
 
 Each business has a way of measuring their success internally and externally as compared to other business. These are called **KPI**s (**K**ey **P**erformance **I**ndicators) or **OKR**s (**O**bjectives and **K**ey **R**esults). If you cannot track it or measure it, you do not know **how** well you are doing, as to **what** you want to achieve, on the reason **why** you are engaged in this specific business.
 
