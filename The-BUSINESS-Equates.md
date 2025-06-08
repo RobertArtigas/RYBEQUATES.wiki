@@ -14,93 +14,93 @@ This is the original category that started this EQUATES programming path. There 
 
 ## Screen
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A01.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A03.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A04.png)
 
 #
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A05.png)
 
 #
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A06.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A06.png)
 
 #
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A07.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A07.png)
 
 #
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A08.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A08.png)
 
 #
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A09.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A09.png)
 
 ## Clarion Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B02.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B03.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B04.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B05.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B06.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B07.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_B08.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B06.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B07.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_B08.png)
 
 ## CSharp Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C09.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C09.png)
 
 ## Python Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C19.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C19.png)
 
 ## TypeScript Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C21.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C29.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C29.png)
 
 
 ## JavaScript Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C31.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_C39.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_C39.png)
 
 
 ## CSV Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D02.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_D01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_D02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_D03.png)
 
 ## Text Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_31.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_32.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_32.png)
 
 ## XML Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D19.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_D11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_D19.png)
 
 ## JSON Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D21.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_D29.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_D21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_D29.png)
 
 ##
 
