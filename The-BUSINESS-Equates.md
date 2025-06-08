@@ -8,7 +8,7 @@ Each business has a way of measuring their success internally and externally as 
 
 In the US (United States of America) the taxing authority, the [IRS](https://www.irs.gov/statistics/soi-tax-stats-business-tax-statistics) has some business tax statistics that it expects your specific business to have that are similar to other businesses in the same industry or category. They are measuring your performance as compared to an industry standard.
 
-Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that concept, creation, operations, and goals should become easier in any specific industry.
+Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that concept, creation, operations, and goals should become easier in any specific business within any specific industry.
 
 This is the original category that started this EQUATES generator programming path. There was a need to express this concept in a way that could be automated with programming. And it all started with the **why**, **how**, and **what** of manufacturing.
 
