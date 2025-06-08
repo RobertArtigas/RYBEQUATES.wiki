@@ -4,11 +4,11 @@ The **BUSINESS** category came from my brain during a weekend while I was thinki
 
 Each has industry has a **BOM** (**B**ill **O**f **M**aterials) and a **BOO** (**B**ill **O**f **O**perations). So it really does not matter what is the business category. Once the concept is understood and practiced, you should be able to run any business, including your day-to-day life. The term **serial entrepreneur** is what we call these individuals.
 
-Each business has a way of measuring their success internally and externally as compared to other business. These are called **KPI**s (**K**ey **P**erformance **I**ndicators) or **OKR**s (**O**bjectives and **K**ey **R**esults). If you cannot track it or measure it, you do not know **how** well you are doing, as to **what** you want to achieve, on the reason **why** you are engaged in this business.
+Each business has a way of measuring their success internally and externally as compared to other business. These are called **KPI**s (**K**ey **P**erformance **I**ndicators) or **OKR**s (**O**bjectives and **K**ey **R**esults). If you cannot track it or measure it, you do not know **how** well you are doing, as to **what** you want to achieve, on the reason **why** you are engaged in this specific business.
 
-In the US (United States of America) the taxing authority, the [IRS](https://www.irs.gov/statistics/soi-tax-stats-business-tax-statistics) has some business tax statistics that it expects your specific business to have that are similar to other businesses in the same industry or category. 
+In the US (United States of America) the taxing authority, the [IRS](https://www.irs.gov/statistics/soi-tax-stats-business-tax-statistics) has some business tax statistics that it expects your specific business to have that are similar to other businesses in the same industry or category. They are measuring your performance as compared to an industry standard.
 
-Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that concept, creation, operations, and goals become easier.
+Be aware, under _**game theory**_, that a business is an **infinite** game, not a **finite** game. Once you understand that concept, creation, operations, and goals should become easier in any specific industry.
 
 This is the original category that started this EQUATES generator programming path. There was a need to express this concept in a way that could be automated with programming. And it all started with the **why**, **how**, and **what** of manufacturing.
 
