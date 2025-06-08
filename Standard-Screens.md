@@ -3,15 +3,15 @@ There are two standard screens available on all the templates.
 
 ## Documentation
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A10.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A10.png)
 
 ## Templates List
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A11.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Business_A12.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Business_A12.png)
 
 ##
 
