@@ -3,37 +3,37 @@ The continent definitions can be found on [Wikepedia](https://en.wikipedia.org/w
 
 ## Screens
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_01.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_03.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_04.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_05.png)
 
 ## Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_12.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_12.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_21.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_31.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Continent_32.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Continent_32.png)
 
 ##
 
