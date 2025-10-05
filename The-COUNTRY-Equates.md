@@ -10,45 +10,45 @@ The **value** string consists of a **HASC** value formatted **CONTINENT** code, 
 
 ## Screens
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_01.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_03.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_04.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_05.png)
 
 ##
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_06.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_06.png)
 
 ##
 
 ## Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_12.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_13.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_14.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_12.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_13.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_14.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_21.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_22.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_22.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_31.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Country_32.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Country_32.png)
 
 ##
 
@@ -62,7 +62,40 @@ The **value** string consists of a **HASC** value formatted **CONTINENT** code, 
 
 "I'm not crazy about reality, but it's still <br/>
 the only place to get a decent meal." <br/>
-_-Groucho_ <br/>
+_- Groucho_ <br/>
+
+##
+###
+
+_Game of Thrones - Karliene Version_ <br/>
+ <br/>
+A Raven <br/>
+Flies from the North to the Sea <br/>
+A Dragon <br/>
+Whispers her name in the East <br/>
+The Watcher <br/>
+Waits on the Northern Wall <br/>
+A Daughter <br/>
+Picks up a Warrior's Sword <br/>
+ <br/>
+A Raven <br/>
+Flies from the North to the Sea <br/>
+A Dragon <br/>
+Whispers her name in the East <br/>
+A Brother <br/>
+Bound to a Love he must Hide <br/>
+The Younger's <br/>
+Armor is Worn in the Mind <br/>
+ <br/>
+A Cold Iron Throne <br/>
+Holds a boy barely Grown <br/>
+And now it is Known <br/>
+ <br/>
+A Claim to the Prize <br/>
+A Crown laced in Lies <br/>
+You Win or you Die <br/>
+ <br/>
+
 
 
 ##
