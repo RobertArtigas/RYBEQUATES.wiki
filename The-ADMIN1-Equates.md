@@ -4,32 +4,32 @@ The data here has an added header for convenience.
 
 ## Screens
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_A01.png)
 #
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_A02.png)
 #
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_A03.png)
 #
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_A04.png)
 #
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_A05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_A05.png)
 
 ## Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B02.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B03.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B09.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B09.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B19.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B19.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B21.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Admin_B29.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Admin_B29.png)
 
 ## 
 
