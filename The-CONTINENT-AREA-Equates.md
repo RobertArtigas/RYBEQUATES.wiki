@@ -4,38 +4,38 @@ There seems to be no agreement of doing the grouping in any particular way. So t
 
 ## Screens
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_01.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_03.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_04.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_05.png)
 
 ## Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_12.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_13.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_12.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_13.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_21.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_31.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/ContinentArea_32.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/ContinentArea_32.png)
 
 ##
 
