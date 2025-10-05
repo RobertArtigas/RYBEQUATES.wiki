@@ -10,37 +10,37 @@ If you are not comfortable with some of the categories, stick to the legal categ
 
 ## Screen
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_31.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_32.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_32.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_33.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_33.png)
 
 #
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_34.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_34.png)
 
 #
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_35.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_35.png)
 
 ## Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_01.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_02.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_11.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_21.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Entity_22.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Entity_22.png)
 
 ##
 
