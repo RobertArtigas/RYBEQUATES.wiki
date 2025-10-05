@@ -12,82 +12,82 @@ The complete set of language standards can be downloaded for the [SIL](https://i
 
 ## Screens
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_01.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_03.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_04.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_05.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_06.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_06.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_07.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_07.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_08.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_08.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_09.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_09.png)
 <!--
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_10.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_11.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_12.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_10.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_12.png)
 -->
 
 ## Equates ISO-639-1
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_31.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_32.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_33.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_34.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_32.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_33.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_34.png)
 
 ## Equates ISO-639-2B
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_61.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_62.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_63.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_64.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_61.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_62.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_63.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_64.png)
 
 ## Equates ISO-639-2T
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_71.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_72.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_73.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_74.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_71.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_72.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_73.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_74.png)
 
 ## Equates ISO-639-3
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_81.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_82.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_83.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_84.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_81.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_82.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_83.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_84.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_41.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_42.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_41.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_42.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_51.png)
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/Language_52.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_51.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/Language_52.png)
 
 ##
 
