@@ -6,35 +6,35 @@ While GIS involves localization of objects, it is at the level we are discussing
 
 ## Screens
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_01.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_01.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_02.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_02.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_03.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_03.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_04.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_04.png)
 
 ##
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_05.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_05.png)
 
 ## Equates
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_11.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_11.png)
 
 ## Data
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_21.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_21.png)
 
 ## Text
 
-![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/images/StarSystem_31.png)
+![A](https://github.com/RobertArtigas/RYBEQUATES/blob/main/imageswiki/StarSystem_31.png)
 
 ##
 
