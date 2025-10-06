@@ -88,10 +88,10 @@ A Brother <br/>
 Bound to a Love he must Hide <br/>
 The Younger's <br/>
 Armor is Worn in the Mind <br/>
-**An Oath <br/>**
-**Sworn in the Dark of the Night <br/>**
-**A Winter <br/>**
-**Coming with a Storm's Might <br/>**
+An Oath <br/>
+Sworn in the Dark of the Night <br/>
+A Winter <br/>
+Coming with a Storm's Might <br/>
  <br/>
 A Cold Iron Throne <br/>
 Holds a boy barely Grown <br/>
