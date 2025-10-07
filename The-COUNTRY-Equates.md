@@ -78,21 +78,21 @@ Waits on the Northern Wall <br/>
 A Daughter <br/>
 Picks up a Warrior's Sword <br/>
  <br/>
-<!--
-_A Raven <br/>_
-_Flies from the North to the Sea <br/>_
-_A Dragon <br/>_
-_Whispers her name in the East <br/>_
--->
 A Brother <br/>
 Bound to a Love he must Hide <br/>
 The Younger's <br/>
 Armor is Worn in the Mind <br/>
+<!--
+A Raven <br/>
+Flies from the North to the Sea <br/>
+A Dragon <br/>
+Whispers her name in the East <br/>
+
 An Oath <br/>
 Sworn in the Dark of the Night <br/>
 A Winter <br/>
 Coming with a Storm's Might <br/>
- <br/>
+ <br/>-->
 A Cold Iron Throne <br/>
 Holds a boy barely Grown <br/>
 And now it is Known <br/>
