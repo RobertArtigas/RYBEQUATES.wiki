@@ -101,6 +101,6 @@ Sing for the laughter and sing for the tear <br/>
 Sing with me, if it's just for today <br/>
 Maybe tomorrow, the good Lord will take you away <br/>
  <br/>
-_Dream On - Aerosmith_ <br/>
+_[**Dream On**](https://www.youtube.com/watch?v=54BCLYNkFKg) - Aerosmith_ <br/>
 
 ##
