@@ -72,6 +72,6 @@ It whispers "No, this will be the last" <br/>
  <br/>
 And the wind cries Mary <br/>
  <br/>
-_The Wind Cries Mary - Jimi Hendrix_ <br/>
+_[**The Wind Cries Mary**](https://www.youtube.com/watch?v=1AyVXGHxHec) - Jimi Hendrix_ <br/>
 
 ##
