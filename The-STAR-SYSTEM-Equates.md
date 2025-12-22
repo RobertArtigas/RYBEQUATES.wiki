@@ -142,6 +142,6 @@ Coming <br/>
 [Outro] <br/>
 Take me away <br/>
  <br/>
-_Prince and the Revolution - Let's Go Crazy!_ <br/>
+_[**Prince and the Revolution**](https://www.youtube.com/watch?v=dmwLlj51iTA) - Let's Go Crazy!_ <br/>
 
 ##
