@@ -50,5 +50,68 @@ I, descender of the demon horde. <br/>
 I, my father's son. <br/>
 _I, Frankenstein._ <br/>
 
+##
+###
 
+[**Imperium’s Dream**](https://www.youtube.com/watch?v=uEeo6TdVcRg) <br/>
+Colm R. McGuinness <br/>
+Warhammer 40K <br/>
+ <br/>
+[Verse 1] <br/>
+In the depths of the void, young men are deployed <br/>
+Out where the stars never gleam <br/>
+We make our last stand with bolters in hand <br/>
+Drunk on our enemy's screams <br/>
+ <br/>
+As the stars all burn cold and the Warp grows so wide <br/>
+Onward, we carry his will <br/>
+We sail ever on, through the cosmic tide <br/>
+Humanity's quest we fulfill <br/>
+ <br/>
+On the field of destruction, we sow what we reap <br/>
+All through our blood and our steel <br/>
+We march ever forward, a promise we keep <br/>
+Only to one shall we kneel <br/>
+ <br/>
+[Chorus] <br/>
+For the emperor's will, the Imperium's dream <br/>
+Hammers of Justice ring out through their screams <br/>
+With bolters of power and chainsword and flame <br/>
+All in God emperor's name <br/>
+ <br/>
+[Verse 2] <br/>
+Purge every heretic, cleanse them in flame <br/>
+Battered and broken we stand <br/>
+Battle brothers are we, all one in the same <br/>
+Bound by the word of one man <br/>
+ <br/>
+Let the guns of war ring, o'er the battle drums beat <br/>
+Our debt is our lives that we owe <br/>
+From the might of our warships, the strength of our fleet <br/>
+Let justice be rained down below <br/>
+ <br/>
+[Chorus] <br/>
+For the emperor's will, the Imperium's dream <br/>
+Hammers of Justice ring out through their screams <br/>
+With bolters of power and chainsword and flame <br/>
+All in God emperor's name <br/>
+ <br/>
+[Bridge] <br/>
+Oh brothers, now, shoulder to shoulder we stand <br/>
+Righteous in noble crusade <br/>
+No treacherous plague shall fall on these lands <br/>
+Remember the pact that we've made <br/>
+ <br/>
+[Chorus] <br/>
+For the emperor's will, the Imperium's dream <br/>
+Hammers of Justice ring out through their screams <br/>
+With bolters of power and chainsword and flame <br/>
+All in God emperor's name <br/>
+ <br/>
+[Outro] <br/>
+For Terra, for glory, for all that we've sworn <br/>
+Our destiny's planted, our enemies scorned <br/>
+Purge every heretic, cleanse them in flame <br/>
+All in God emperor's name <br/>
+ <br/>
 
