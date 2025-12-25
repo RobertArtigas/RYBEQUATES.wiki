@@ -139,4 +139,4 @@ In that sacred place HID from the eyes of man  <br/>
 is the third gold tablet that completes the plan...  <br/>
 GO now... GO now... Go north... Go north... <br/>
  <br/>
-_The Oracle of all Knowledge - The Golden Voyage of Simbad_ <br/>
+_[**The Oracle of all Knowledge**](https://www.youtube.com/watch?v=LV9YlczMZ38) - The Golden Voyage of Simbad_ <br/>
