@@ -32,3 +32,56 @@ future is only a stubbornly persistent illusion." <br/>
 _- Albert Einstein_ <br/>
 
 ##
+
+[**For the Guard**](https://www.youtube.com/watch?v=ctYFjwA8pf8) <br/>
+Colm R. McGuinness <br/>
+WarHammer40K <br/>
+ <br/>
+[Verse 1] <br/>
+Our will is unbroken, unmatched by design <br/>
+The first line of defence, the unbreakable line <br/>
+We answer to Parley with Mortars and guns <br/>
+The Astra Militarum bows only to one <br/>
+ <br/>
+'Till the skies turn to ash and the cities to dust <br/>
+We fight for the Golden King, in him we trust <br/>
+With suits made of steel and hearts made of stone <br/>
+We're the sword of mankind and the fist of the throne <br/>
+ <br/>
+[Chorus] <br/>
+For the Guard, for the Guard, we all stand as one <br/>
+With Lasguns held high 'till the battle is won <br/>
+For the Guard, for the Guard, march on 'till we fall <br/>
+The Emperor protects, and so must we all <br/>
+ <br/>
+[Verse 2] <br/>
+We lay siege to the Xenos, no matter the risk <br/>
+With Basilisk, Manticore, lances and fist <br/>
+Sending back chaos to where it came from <br/>
+We strike down rebellion and treacherous scum <br/>
+ <br/>
+We'll crush the ork rabble and the Tyranid swarm <br/>
+Lay waste to the Necrons, with bullets we storm <br/>
+From Krieg back to Cadia, they fear our name <br/>
+The Imperial Guard, humanity's flame <br/>
+ <br/>
+[Chorus] <br/>
+For the Guard, for the Guard, we all stand as one <br/>
+With Lasguns held high 'till the battle is won <br/>
+For the Guard, for the Guard, march on 'till we fall <br/>
+The Emperor protects, and so must we all <br/>
+ <br/>
+[Chorus] <br/>
+For the Guard, for the Guard, we all stand as one <br/>
+With Lasguns held high 'till the battle is won <br/>
+For the Guard, for the Guard, march on 'till we fall <br/>
+The Emperor protects, and so must we all <br/>
+ <br/>
+[Outro] <br/>
+We're the shield, we're the spear, the Imperium's sword <br/>
+We will never show fear in his holy war <br/>
+For the Guard, for the Guard, we'll answer the call <br/>
+The Emperor protects, and so must we all <br/>
+ <br/>
+
+##
