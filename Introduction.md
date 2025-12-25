@@ -34,3 +34,81 @@ To say that for destruction ice <br/>
 Is also great <br/>
 And would suffice. <br/>
 _Fire and Ice - Robert Frost_ <br/>
+ <br/>
+
+##
+
+[**Claim Our Kill**](https://www.youtube.com/watch?v=kobD-TNxWJI) <br/>
+Colm R. McGuinness <br/>
+WarHammer40K <br/>
+ <br/>
+[Refrain] <br/>
+Blóðhrafn skækir yfir død mark <br/>
+Dauð dansar í skugga <br/>
+Sveð mitt syngr við dauðans dans <br/>
+Skál fyrir fallna bræður <br/>
+ <br/>
+[Verse 1] <br/>
+Teeth remember every name <br/>
+Curse and purpose both remain <br/>
+And no golden leash can tame <br/>
+Burn the Codex, break the chains <br/>
+ <br/>
+Oathbreakers, traitorous spawn <br/>
+Show them all what you've become <br/>
+We shred your chaos creed <br/>
+The pack will live, the Warp shall bleed <br/>
+ <br/>
+[Chorus] <br/>
+By fang, by fire, to the final hour <br/>
+Put torch and steel to the mind-sick cowards <br/>
+Hunt the sick corrupted kin <br/>
+We all claim our kill <br/>
+Through russ' strength, we all devour <br/>
+Through ice and war, we cleanse you cowards <br/>
+Purge thе witch-spawn ruinous scum <br/>
+Until blood is spilled <br/>
+ <br/>
+[Refrain] <br/>
+Blóðhrafn skækir yfir død mark <br/>
+Dauð dansar í skugga <br/>
+Sveð mitt syngr við dauðans dans <br/>
+Skál fyrir fallna bræður <br/>
+ <br/>
+[Verse 2] <br/>
+Ash and ruin mark your trail <br/>
+Falseborn gods will always fail <br/>
+Twist-blood kin with rustеd vows <br/>
+Clawless now beneath your crown <br/>
+ <br/>
+We hunt your lies through frost <br/>
+Pay you back for honor lost <br/>
+Your blood will feed the frozen stone <br/>
+Where oath was broken, fate is sown <br/>
+ <br/>
+[Chorus] <br/>
+By fang, by fire, to the final hour <br/>
+Put torch and steel to the mind-sick cowards <br/>
+Hunt the sick corrupted kin <br/>
+We all claim our kill <br/>
+Through russ' strength, we all devour <br/>
+Through ice and war, we cleanse you cowards <br/>
+Purge the witch-spawn ruinous scum <br/>
+Until blood is spilled <br/>
+ <br/>
+[Refrain] <br/>
+Blóðhrafn skækir yfir død mark <br/>
+Dauð dansar í skugga <br/>
+Sveð mitt syngr við dauðans dans <br/>
+Skál fyrir fallna bræður <br/>
+ <br/>
+[Chorus] <br/>
+By fang, by fire, to the final hour <br/>
+Put torch and steel to the mind-sick cowards <br/>
+Hunt the sick corrupted kin <br/>
+We all claim our kill <br/>
+Through russ' strength, we all devour <br/>
+Through ice and war, we cleanse you cowards <br/>
+Purge the witch-spawn ruinous scum <br/>
+Until blood is spilled <br/>
+ <br/>
